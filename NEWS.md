@@ -1,3 +1,14 @@
+# Version 26.11.27
+
+- The package now passes the CI lint gate of `niphr/cstemplate`. The gate
+  found 29 lints in 10 files under `R/`, and the code fixes all 29.
+- Every function in `R/` now ends in an explicit `return()`. Each return keeps
+  the value and the visibility of the old last expression.
+- `T` is now `TRUE`, in 12 places in `R/weather_clean_data.R`.
+- The 3 `stop()` and 2 `warning()` calls in `R/make_skeleton.R` now use
+  `call. = FALSE`. The message text does not change, but the message no
+  longer names the call.
+
 # Version 26.8.23
 
 - The 14-name `utils::globalVariables()` list is gone. Each NSE column name is

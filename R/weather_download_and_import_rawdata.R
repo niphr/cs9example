@@ -103,6 +103,7 @@ weather_download_and_import_rawdata_action <- function(data, argset, tables) {
 
   # special case that runs after everything
   if (argset$last_analysis == TRUE) {}
+  return(invisible(NULL))
 }
 
 # **** data_selector **** ----
@@ -166,7 +167,7 @@ weather_download_and_import_rawdata_data_selector <- function(argset, tables) {
     "data" = d
   )
 
-  retval
+  return(retval)
 }
 
 # **** functions **** ----

@@ -51,8 +51,8 @@ weather_clean_data_action <- function(data, argset, tables) {
   if (argset$first_analysis == TRUE) {}
 
   # Pull out important dates
-  date_min <- min(data$date_municip$date, na.rm = T)
-  date_max <- max(data$date_municip$date, na.rm = T)
+  date_min <- min(data$date_municip$date, na.rm = TRUE)
+  date_max <- max(data$date_municip$date, na.rm = TRUE)
 
   multiskeleton_date <- list()
   # Create skeleton for municip granularity
@@ -90,9 +90,9 @@ weather_clean_data_action <- function(data, argset, tables) {
     )
   ][,
     .(
-      temp_max = mean(temp_max, na.rm = T),
-      temp_min = mean(temp_min, na.rm = T),
-      precip = mean(precip, na.rm = T),
+      temp_max = mean(temp_max, na.rm = TRUE),
+      temp_min = mean(temp_min, na.rm = TRUE),
+      precip = mean(precip, na.rm = TRUE),
       granularity_geo = "county"
     ),
     by = .(
@@ -107,9 +107,9 @@ weather_clean_data_action <- function(data, argset, tables) {
   # Aggregate up to higher geographical granularities (nation)
   multiskeleton_date$nation <- multiskeleton_date$municip[,
     .(
-      temp_max = mean(temp_max, na.rm = T),
-      temp_min = mean(temp_min, na.rm = T),
-      precip = mean(precip, na.rm = T),
+      temp_max = mean(temp_max, na.rm = TRUE),
+      temp_min = mean(temp_min, na.rm = TRUE),
+      precip = mean(precip, na.rm = TRUE),
       granularity_geo = "nation",
       location_code = "nation_nor"
     ),
@@ -132,9 +132,9 @@ weather_clean_data_action <- function(data, argset, tables) {
   skeleton_isoyearweek[, isoyearweek := cstime::date_to_isoyearweek_c(date)]
   skeleton_isoyearweek <- skeleton_isoyearweek[,
     .(
-      temp_max = mean(temp_max, na.rm = T),
-      temp_min = mean(temp_min, na.rm = T),
-      precip = mean(precip, na.rm = T),
+      temp_max = mean(temp_max, na.rm = TRUE),
+      temp_min = mean(temp_min, na.rm = TRUE),
+      precip = mean(precip, na.rm = TRUE),
       granularity_time = "isoyearweek"
     ),
     keyby = .(
@@ -164,7 +164,7 @@ weather_clean_data_action <- function(data, argset, tables) {
       skeleton_date,
       skeleton_isoyearweek
     ),
-    use.names = T
+    use.names = TRUE
   )
 
   # put data in db table
@@ -172,6 +172,7 @@ weather_clean_data_action <- function(data, argset, tables) {
 
   # special case that runs after everything
   if (argset$last_analysis == TRUE) {}
+  return(invisible(NULL))
 }
 
 # **** data_selector **** ----
@@ -267,7 +268,7 @@ weather_clean_data_data_selector <- function(argset, tables) {
     "date_municip" = d
   )
 
-  retval
+  return(retval)
 }
 
 # **** functions **** ----

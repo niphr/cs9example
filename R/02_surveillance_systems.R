@@ -11,4 +11,5 @@
 
 set_surveillance_systems <- function() {
   global$ss <- cs9::SurveillanceSystem_v9$new()
+  return(invisible(global$ss))
 }

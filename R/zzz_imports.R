@@ -14,5 +14,5 @@
 # unused should be removed from Imports instead.
 ignore_unused_imports <- function() {
   rmarkdown::render # via ns = "rmarkdown" in R/10_onLoad.R
-  progress::progress_bar # via progressr::handler_progress() in R/10_onLoad.R
+  return(progress::progress_bar) # via progressr::handler_progress() in R/10_onLoad.R
 }

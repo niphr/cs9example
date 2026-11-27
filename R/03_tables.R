@@ -59,7 +59,7 @@ set_db_tables <- function() {
   )
 
   ## > anon_example_weather_data ----
-  global$ss$add_table(
+  return(global$ss$add_table(
     name_access = c("anon"),
     name_grouping = "example_weather",
     name_variant = "data",
@@ -99,5 +99,5 @@ set_db_tables <- function() {
     ),
     validator_field_types = csdb::validator_field_types_csfmt_rts_data_v2,
     validator_field_contents = csdb::validator_field_contents_csfmt_rts_data_v2
-  )
+  ))
 }

@@ -34,7 +34,7 @@ make_skeleton_date <- function(
 ) {
   # Input validation
   if (missing(date_min) || missing(date_max) || missing(granularity_geo)) {
-    stop("date_min, date_max, and granularity_geo are required arguments")
+    stop("date_min, date_max, and granularity_geo are required arguments", call. = FALSE)
   }
 
   # Convert dates if needed
@@ -47,7 +47,7 @@ make_skeleton_date <- function(
 
   # Validate date order
   if (date_min > date_max) {
-    stop("date_min must be <= date_max")
+    stop("date_min must be <= date_max", call. = FALSE)
   }
 
   # Create date sequence
@@ -61,7 +61,7 @@ make_skeleton_date <- function(
     warning(sprintf(
       "No valid locations found for granularity_geo values: %s",
       paste(granularity_geo, collapse = ", ")
-    ))
+    ), call. = FALSE)
     return(data.table::data.table())
   }
 
@@ -128,7 +128,8 @@ make_skeleton_isoyearweek <- function(
       missing(granularity_geo)
   ) {
     stop(
-      "isoyearweek_min, isoyearweek_max, and granularity_geo are required arguments"
+      "isoyearweek_min, isoyearweek_max, and granularity_geo are required arguments",
+      call. = FALSE
     )
   }
 
@@ -145,7 +146,7 @@ make_skeleton_isoyearweek <- function(
     warning(sprintf(
       "No valid locations found for granularity_geo values: %s",
       paste(granularity_geo, collapse = ", ")
-    ))
+    ), call. = FALSE)
     return(data.table::data.table())
   }
 

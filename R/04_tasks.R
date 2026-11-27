@@ -71,7 +71,7 @@ set_tasks <- function() {
 
   ## > weather_export_plots ----
   # cs9::run_task_sequentially_as_rstudio_job_using_load_all("weather_export_plots")
-  global$ss$add_task(
+  return(global$ss$add_task(
     name_grouping = "weather",
     name_action = "export_plots",
     name_variant = NULL,
@@ -96,5 +96,5 @@ set_tasks <- function() {
 
       # output
     )
-  )
+  ))
 }

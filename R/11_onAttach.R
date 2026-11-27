@@ -13,10 +13,10 @@
   version <- tryCatch(
     utils::packageDescription("cs9example", fields = "Version"),
     warning = function(w){
-      1
+      return(1)
     }
   )
 
   packageStartupMessage(paste0("cs9example ",version))
-  packageStartupMessage(paste0("cs9 ",utils::packageDescription("cs9", fields = "Version")))
+  return(packageStartupMessage(paste0("cs9 ",utils::packageDescription("cs9", fields = "Version"))))
 }

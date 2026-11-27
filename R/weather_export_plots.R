@@ -79,6 +79,7 @@ weather_export_plots_action <- function(data, argset, tables) {
   # special case that runs after everything
   # copy to anon_web?
   if (argset$last_analysis == TRUE) {}
+  return(invisible(NULL))
 }
 
 # **** data_selector **** ----
@@ -173,7 +174,7 @@ weather_export_plots_data_selector <- function(argset, tables) {
   retval <- list(
     "data" = d
   )
-  retval
+  return(retval)
 }
 
 # **** functions **** ----
