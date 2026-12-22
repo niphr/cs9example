@@ -52,9 +52,6 @@
   # 04_tasks.R
   set_tasks()
 
-  # 05_deliverables.R
-  # set_deliverables()
-
   # Formatting for progress bars.
   progressr::handlers(progressr::handler_progress(
     format = "[:bar] :current/:total (:percent) in :elapsedfull, eta: :eta",

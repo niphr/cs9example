@@ -53,7 +53,6 @@ weather_download_and_import_rawdata_action <- function(data, argset, tables) {
   a <- data$data$properties$timeseries
   res <- vector("list", length = length(a) - 1)
   for (i in seq_along(res)) {
-    # i = 1
     time_from <- a[[i]]$time
     if ("next_1_hours" %in% names(a[[i]]$data)) {
       time_var <- "next_1_hours"
@@ -134,8 +133,6 @@ weather_download_and_import_rawdata_data_selector <- function(argset, tables) {
   # NSE column names, declared so R CMD check does not read them as undefined globals
   lat <- location_code <- long <- NULL
   if (plnr::is_run_directly()) {
-    # sc::tm_get_plans_argsets_as_dt("weather_download_and_import_rawdata")
-
     index_plan <- 1
 
     argset <- global$ss$shortcut_get_argset(

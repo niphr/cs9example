@@ -54,5 +54,4 @@ global <- new.env()
 # https://github.com/rstudio/rmarkdown/issues/1632
 # An error is thrown when rendering multiple rmarkdown documents in parallel.
 clean_tmpfiles_mod <- function() {
-  # message("Calling clean_tmpfiles_mod()")
 }
