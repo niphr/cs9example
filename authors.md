@@ -15,16 +15,16 @@ for other contributors. 🙏
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/csids/cs9/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/niphr/cs9example/blob/main/DESCRIPTION)
 
 White RA (2026). *cs9example: A skeleton implementation of cs9 (Core
-Surveillance 9)*. R package version 26.11.27,
-<https://www.csids.no/cs9/>.
+Surveillance 9)*. R package version 26.12.22,
+<https://niphr.github.io/cs9example/>.
 
     @Manual{,
       title = {cs9example: A skeleton implementation of cs9 (Core Surveillance 9)},
       author = {Richard Aubrey White},
       year = {2026},
-      note = {R package version 26.11.27},
-      url = {https://www.csids.no/cs9/},
+      note = {R package version 26.12.22},
+      url = {https://niphr.github.io/cs9example/},
     }

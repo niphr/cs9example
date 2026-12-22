@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 26.12.22
+
+- `DESCRIPTION` gives the current website and issue tracker.
+
 ## Version 26.11.27
 
 - The package now passes the CI lint gate of `niphr/cstemplate`. The
@@ -106,9 +110,9 @@
   `R CMD check` reported the mismatch. `rmarkdown` stays in `Imports`:
   it is a genuine load-time dependency, named by a string in
   `assignInNamespace(ns = "rmarkdown")`.
-- [`library(cs9example)`](https://www.csids.no/cs9/) now runs with no
-  database server and no `.Renviron`. When `CS9_DBCONFIG_ACCESS` is
-  empty, `.onLoad()` configures a SQLite backend under
+- [`library(cs9example)`](https://niphr.github.io/cs9example/) now runs
+  with no database server and no `.Renviron`. When `CS9_DBCONFIG_ACCESS`
+  is empty, `.onLoad()` configures a SQLite backend under
   `file.path(tempdir(), "cs9example")` and calls
   [`cs9::reload_db_config()`](https://niphr.github.io/cs9/reference/reload_db_config.html),
   so both tables register against SQLite files. A `.Renviron` still

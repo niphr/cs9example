@@ -67,5 +67,5 @@ argset <- list(
 weather_export_plots_action(data = d, argset = argset, tables = NULL)
 #> Saving 6.67 x 6.67 in image
 fs::dir_ls(argset$output_dir)
-#> /tmp/RtmpgVOP0U/cs9example-plots/weather_county_nor03.png
+#> /tmp/Rtmp1BxnVR/cs9example-plots/weather_county_nor03.png
 ```
