@@ -1,3 +1,7 @@
+# Version 26.12.22
+
+- `DESCRIPTION` gives the current website and issue tracker.
+
 # Version 26.11.27
 
 - The package now passes the CI lint gate of `niphr/cstemplate`. The gate

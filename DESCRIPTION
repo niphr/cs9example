@@ -1,6 +1,6 @@
 Package: cs9example
 Title: A skeleton implementation of cs9 (Core Surveillance 9)
-Version: 26.11.27
+Version: 26.12.22
 Authors@R:
     c(
       person(
@@ -17,8 +17,8 @@ Authors@R:
     )
 Description: A skeleton implementation of cs9 (Surveillance Core 9).
 License: MIT + file LICENSE
-URL: https://www.csids.no/cs9/
-BugReports: https://github.com/csids/cs9/issues
+URL: https://niphr.github.io/cs9example/, https://github.com/niphr/cs9example
+BugReports: https://github.com/niphr/cs9example/issues
 Depends:
     R (>= 4.1.0)
 Imports:
